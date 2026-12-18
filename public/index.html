@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SmartCampus | Smart Student Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">🎓 SmartCampus <span>SDG 4: Quality Education</span></div>
+    <nav id="nav">
+      <button data-tab="dashboard" class="active">Dashboard</button>
+      <button data-tab="attendance">Attendance</button>
+      <button data-tab="assignments">Assignments</button>
+      <button data-tab="notices">Notices</button>
+      <button data-tab="reminders">Reminders</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="toast" class="toast" hidden></div>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="tab active">
+      <h2>Student Workspace</h2>
+      <div class="cards">
+        <div class="card"><p>Total Students</p><h3 id="statStudents">0</h3></div>
+        <div class="card"><p>Attendance Rate</p><h3 id="statAttendance">0%</h3></div>
+        <div class="card"><p>Assignments</p><h3 id="statAssignments">0</h3></div>
+        <div class="card"><p>Notices</p><h3 id="statNotices">0</h3></div>
+      </div>
+      <div class="grid2">
+        <div class="panel"><h3>Upcoming Assignments</h3><ul id="dashAssignments" class="list"></ul></div>
+        <div class="panel"><h3>Recent Notices</h3><ul id="dashNotices" class="list"></ul></div>
+      </div>
+    </section>
+
+    <!-- Attendance -->
+    <section id="attendance" class="tab">
+      <h2>Attendance Management</h2>
+      <form id="attendanceForm" class="panel form">
+        <select name="studentId" id="studentSelect" required></select>
+        <input name="subject" placeholder="Subject" required />
+        <input name="date" type="date" />
+        <select name="status"><option>Present</option><option>Absent</option></select>
+        <button class="btn">Add Attendance</button>
+      </form>
+      <div class="panel"><ul id="attendanceList" class="list"></ul></div>
+    </section>
+
+    <!-- Assignments -->
+    <section id="assignments" class="tab">
+      <h2>Assignment Management</h2>
+      <form id="assignmentForm" class="panel form">
+        <input name="title" placeholder="Title" required />
+        <input name="subject" placeholder="Subject" required />
+        <input name="dueDate" type="date" required />
+        <input name="description" placeholder="Description (optional)" />
+        <button class="btn">Add Assignment</button>
+      </form>
+      <div class="panel"><ul id="assignmentList" class="list"></ul></div>
+    </section>
+
+    <!-- Notices -->
+    <section id="notices" class="tab">
+      <h2>Notice Board</h2>
+      <form id="noticeForm" class="panel form">
+        <input name="title" placeholder="Notice title" required />
+        <input name="content" placeholder="Notice content" required />
+        <button class="btn">Publish Notice</button>
+      </form>
+      <div class="panel"><ul id="noticeList" class="list"></ul></div>
+    </section>
+
+    <!-- Reminders -->
+    <section id="reminders" class="tab">
+      <h2>Smart Reminders</h2>
+      <form id="reminderForm" class="panel form">
+        <input name="task" placeholder="Task" required />
+        <input name="date" type="date" />
+        <button class="btn">Add Reminder</button>
+      </form>
+      <div class="panel"><ul id="reminderList" class="list"></ul></div>
+    </section>
+  </main>
+
+  <footer>SmartCampus • SDG 4: Quality Education • Lenovo Bharat Cares Capstone</footer>
+  <script src="script.js"></script>
+</body>
+</html>

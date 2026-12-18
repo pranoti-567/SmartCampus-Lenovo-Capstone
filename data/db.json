@@ -1,0 +1,80 @@
+{
+  "students": [
+    {
+      "id": "befed112-fb4f-4457-9da4-0c55703ffec7",
+      "name": "Aarav Sharma",
+      "rollNo": "CS101",
+      "course": "B.Tech CSE"
+    },
+    {
+      "id": "ba7d398a-c6ee-442f-8450-8e0624c5e397",
+      "name": "Priya Singh",
+      "rollNo": "CS102",
+      "course": "B.Tech CSE"
+    },
+    {
+      "id": "68fbd7c0-d065-4421-aac3-afdd857b5699",
+      "name": "Rohan Verma",
+      "rollNo": "CS103",
+      "course": "B.Tech CSE"
+    },
+    {
+      "id": "c879f8ab-d254-4596-8798-a27eccac44ae",
+      "name": "Ananya Gupta",
+      "rollNo": "CS104",
+      "course": "B.Tech CSE"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "51a8b157-a6da-454f-8059-841eae84dbd4",
+      "studentId": "befed112-fb4f-4457-9da4-0c55703ffec7",
+      "studentName": "Aarav Sharma",
+      "subject": "Web Technologies",
+      "date": "2026-12-18",
+      "status": "Present"
+    },
+    {
+      "id": "8727bae4-94e9-47c4-bac2-a9f6cef46cb6",
+      "studentId": "ba7d398a-c6ee-442f-8450-8e0624c5e397",
+      "studentName": "Priya Singh",
+      "subject": "Web Technologies",
+      "date": "2026-12-18",
+      "status": "Present"
+    },
+    {
+      "id": "d6961a88-6506-4c4c-ad5c-2ffa7bf3176c",
+      "studentId": "68fbd7c0-d065-4421-aac3-afdd857b5699",
+      "studentName": "Rohan Verma",
+      "subject": "Web Technologies",
+      "date": "2026-12-18",
+      "status": "Absent"
+    },
+    {
+      "id": "18a7f227-4bda-4b0a-b11b-a10678ce0e41",
+      "studentId": "c879f8ab-d254-4596-8798-a27eccac44ae",
+      "studentName": "Ananya Gupta",
+      "subject": "Web Technologies",
+      "date": "2026-12-18",
+      "status": "Present"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "432c8bc6-2be1-4b1a-91ab-1230c4a28fdd",
+      "title": "REST API Design",
+      "subject": "Web Technologies",
+      "dueDate": "2026-12-18",
+      "description": "Design a REST API for a library system."
+    }
+  ],
+  "notices": [
+    {
+      "id": "a29dcc3d-2726-4b54-90b1-5539e1995a7a",
+      "title": "Welcome to SmartCampus",
+      "content": "Check this board regularly for academic announcements.",
+      "date": "2026-12-18"
+    }
+  ],
+  "reminders": []
+}

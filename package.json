@@ -1,0 +1,15 @@
+{
+  "name": "smartcampus",
+  "version": "1.0.0",
+  "description": "SmartCampus - A Smart Student Management System (SDG 4: Quality Education)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "lowdb": "^7.0.1"
+  }
+}
